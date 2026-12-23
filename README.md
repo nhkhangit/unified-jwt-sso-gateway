@@ -13,7 +13,7 @@ A zero-dependency **Go 1.22** reference gateway implementing **Cross-Subdomain U
 sequenceDiagram
     participant U as Browser
     participant GW as Go SSO Gateway (Edge)
-    participant S1 as docs.geometal.store
+    participant S1 as sa.geometal.store
     participant S2 as arch.geometal.store
 
     U->>GW: Request with .geometal.example HttpOnly Cookie
@@ -22,6 +22,8 @@ sequenceDiagram
     GW-->>S1: Forward Authenticated Identity Claims
     GW-->>S2: Same Cookie Valid Across Subdomains
 ```
+
+How does this gateway fit into a site with independent frontends? Follow a reader from the learning hub to the diagram viewer in the [Geometal multi-subdomain SSO blueprint (Vietnamese)](https://arch.geometal.store/blueprints/geometal-unified-sso-subdomain-edge).
 
 ## Security Controls Implemented
 
